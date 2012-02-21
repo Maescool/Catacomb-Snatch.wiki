@@ -13,4 +13,4 @@ See ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02
 
 ## Instructions
 
-<img src=http://imgur.com/fXj4G" />
+<img src=http://i.imgur.com/2XWjC.png" />
