@@ -2,7 +2,7 @@
 
 Welcome to the Catacomb-Snatch wiki!
 
-## Building the Jar
+## Building the sources
 
 See ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02/20/how-to-use-the-catacomb-snatch-source-code/) by Jeb
 
