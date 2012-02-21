@@ -19,8 +19,11 @@ The ability to upgrade your Turrets and Harvesters to maximum level 3 for the pr
 ***
 
 level 1 : 500 coins
+
 level 2 : 1000 coins
+
 level 3 : 5000 coins
+
 
 but you can ofcourse change these because you have the sourcecode. You can find them at the classes 
 - Turret.jar
