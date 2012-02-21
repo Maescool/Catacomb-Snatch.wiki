@@ -2,11 +2,11 @@
 
 Welcome to the Catacomb-Snatch wiki!
 
-Go to the other pages for more info
+## Building the Jar
 
+See ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02/20/how-to-use-the-catacomb-snatch-source-code/) by Jeb
 
+## Documentation
 
-
-------------------
-UNDER CONSTRUCTION
-------------------
+* [Catacomb Snatch info]: the game documentation
+* [Features and Bugfixes]: a list of the main changes from the Mojang release
