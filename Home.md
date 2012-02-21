@@ -8,5 +8,5 @@ See ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02
 
 ## Documentation
 
-* [Catacomb Snatch info]: the game documentation
-* [Features and Bugfixes]: a list of the main changes from the Mojang release
+* [[Catacomb Snatch info]]: the game documentation
+* [[Features and Bugfixes]]: a list of the main changes from the Mojang release
