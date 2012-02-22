@@ -1,4 +1,5 @@
 
+
 **Build 22 FEB 2012 01:50 PM CEST**
 
 Bug fix : fixed the messages about cost value
@@ -26,6 +27,7 @@ Feature : Added new images for upgraded Turrets (Harvester images coming soon)
 Feature : There is now a max value for monster spawning to make sure your game doesn't crash when being AFK
 
 
+
 **Build 21 FEB 2012 7:45 PM CEST**
 
 Bug fix : Some formatting fixes (sourcecode)
@@ -33,6 +35,7 @@ Bug fix : Some formatting fixes (sourcecode)
 Feature : Level Select now works with your mouse instead of just the arrow keys.
 
 Feature : Difficuly selecting (make it easy, medium or hard)
+
 
 **Build 21 FEB 2012 5:05 PM CEST**
 
