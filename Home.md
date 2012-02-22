@@ -5,7 +5,7 @@ Welcome to the Catacomb-Snatch wiki!
 ## Player info
 
 * [[Player guide]]
-* [Changelog](../blob/master/CHANGELOG)
+* [Changelog](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
 
 ## Developer info
 
