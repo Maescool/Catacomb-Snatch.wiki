@@ -8,10 +8,6 @@ See ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02
 
 ## Documentation
 
-* [[Catacomb Snatch info]]: the game documentation
+* [[Player guide]
 * [Changelog](../blob/master/CHANGELOG)
 * [[Who's who]]: The core team behind the project
-
-## Instructions
-
-<img src=http://i.imgur.com/2XWjC.png" />
