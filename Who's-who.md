@@ -10,6 +10,6 @@ Here is the current core team of the project.
 
 ### Notable contributors
 
-The following coders have recently made important [contributions](../contributors) to the game:
+The following coders have also made important [contributions](../contributors) to the game:
 
 [@xPaw](/xPaw), [@master-lincoln](/master-lincoln), [@BubblegumBalloon](/BubblegumBalloon)
