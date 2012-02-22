@@ -1,52 +1,55 @@
-Just a normal page about all the stuff added by us.
 
-BUG FIXES
-------------------------------------------------------------------------------------------
-** Harvester Crash Fix
+**Build 22 FEB 2012 01:50 PM CEST**
 
-** Multiplayer lag fix : (Only Temporary fix) 
+Bug fix : fixed the messages about cost value
 
-** Fixed bug where the victory % would go to the wrong player.
+Bug fix : Code cleanup
 
-** SoundSystem update
+Feature : Show host their IP adress
 
-** Fixed bugs where RailDroads weren't unloading their resources at spawn
+Feature : Display a message if the player doesn't have enough money to buy a shop item
 
-** Fixed bug where Turrets tried to destroy the 'resource pillar' in the middle
+Feature : The health of Turrets and Harvester now shows a bar instead of 20 / 20
 
-** Fixed sound crash with Linux
+Feature : Reworked level select GUI (screenshot below)
 
+Feature : Now the health of Turrets and Harversters increases when upgrading them
 
+Feature : Added a How-To-Play screen (how-to-play button on titlescreen)
 
+Feature : You can now exit levels by clicking 'esc' button
 
-ADDED FEATURES
-------------------------------------------------------------------------------------------
+Feature : Added a license to our open-source project
 
-**The ability to upgrade your Turrets and Harvesters to maximum level 3 for the prices :**
+Feature : Added new images for upgraded Turrets (Harvester images coming soon)
 
-
-level 1 : 500 coins
-
-level 2 : 1000 coins
-
-level 3 : 5000 coins
+Feature : There is now a max value for monster spawning to make sure your game doesn't crash when being AFK
 
 
-but you can ofcourse change these because you have the sourcecode. You can find them at the classes 
-- Turret.jar
-- Harvester.jar
-The button to upgrade a machine is by default 'F'.
+**Build 21 FEB 2012 7:45 PM CEST**
 
-**You can see health bars(Turrets) and health and coin bar(Harvesters).**
+Bug fix : Some formatting fixes (sourcecode)
 
-**Added some levels**
+Feature : Level Select now works with your mouse instead of just the arrow keys.
 
-**Level Selection**
+Feature : Difficuly selecting (make it easy, medium or hard)
 
-When you press the start Button ingame you get on a menu where you can select wich level
+**Build 21 FEB 2012 5:05 PM CEST**
 
-you want to play (arrow key selection).
+Bug fix : Fixed Harvester crash
 
-**Aiming is now Mouse-controlled**
+Bug fix : Fixed inverted sores
 
-Aiming now happens with the mouse, shooting is still controlled by spacebar,etc. You can still use the keyboard for when the mouse is idle.
+Bug fix : Temporary fix for multiplayer lag
+
+Bug fix : Fixed bug where RailDroids didn't unload at spawn
+
+Bug fix : Fixed bug where turrets were trying to shoot the TreasureTile
+
+Feature : Added some new levels
+
+Feature : Level selection (so you can have multiple levels)
+
+Feature : Shooting can be mouse-controlled (you still have keyboard aiming if you want to)
+
+Feature : Added some smoother buttons
