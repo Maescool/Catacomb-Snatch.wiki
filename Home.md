@@ -15,4 +15,4 @@ Welcome to the Catacomb-Snatch wiki!
 *Contact*
 
 * IRC: **#catacomb-snatch on freenode**
-* Forums: **(soon)**
+* Forums: **Developer forum on [Catacombsnatch.info](http://catacombsnatch.info/forum/forumdisplay.php?fid=10)**
