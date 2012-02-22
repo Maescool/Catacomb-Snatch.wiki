@@ -2,23 +2,22 @@
 
 Here is the current core team of the project.
 
-### Project leader
+### Project team
+
+**Leader**
 
 * [@Maescool](/Maescool)
 
-### Main developers
+**Official developers**
 
-The following coders have push rights on the repository:
+[@Borsty](/Borsty), [@danielduner](/danielduner), [@flet](/flet), [@judgedead53](/judgedead53), [@Maescool](/Maescool), [@mkalam-alami](/mkalam-alami), [@Scorpion1122](/Scorpion1122)
 
-* [@Borsty](/Borsty)
-* [@danielduner](/danielduner)
-* [@flet](/flet)
-* [@judgedead53](/judgedead53)
-* [@Maescool](/Maescool)
-* [@mkalam-alami](/mkalam-alami)
-* [@Scorpion1122](/Scorpion1122)
+**Community management**
 
-### Community management
+[@Austin01](/Austin01) (catacombsnatch.info webmaster), [@zorro300](/zorro300) (MCForums thread)
 
-* [@Austin01](/Austin01) ([catacombsnatch.info](http://catacombsnatch.info/) webmaster)
-* [@zorro300](/zorro300) (MCForums thread)
+### Main code contributors
+
+The following coders have recently made important [contributions](../contributors) to the game:
+
+[@xPaw](/xPaw), [@master-lincoln](/master-lincoln), [@BubblegumBalloon](/BubblegumBalloon)
