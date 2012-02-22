@@ -10,6 +10,7 @@ See ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02
 
 * [[Catacomb Snatch info]]: the game documentation
 * [[Features and Bugfixes]]: a list of the main changes from the Mojang release
+* [[Who's who]]: The core team behind the project
 
 ## Instructions
 
