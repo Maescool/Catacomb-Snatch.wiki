@@ -47,14 +47,14 @@ When enemies or Tombs are destroyed, coins appear. Grab them before they disappe
 
 ## FAQ
 
-Q: How do I win the game?
+Q: How do I win the game?<br />
 A: Get to the center of the map by blowing up walls, and collect the treasure with Rail-Droids (Carts).
 
-Q: Will Mojang continue developing the game?
+Q: Will Mojang continue developing the game?<br />
 A: Hopefully, but they released the source code so that others can as well.
     
-Q: How do we get the source code?
+Q: How do we get the source code?<br />
 A: By clicking the "Download source code" link in the download page sent to you after you donated.
     
-Q: How do I compile the source-code?
+Q: How do I compile the source-code?<br />
 A: See ["How to use the Catacomb Snatch source code"](http://www.mojang.com/2012/02/20/how-to-use-the-catacomb-snatch-source-code/) by Jeb.
