@@ -5,11 +5,11 @@ Here is the current core team of the project.
 ### Project team
 
 * **Leader**: [@Maescool](/Maescool)
-* **Official developers**: [@Borsty](/Borsty), [@danielduner](/danielduner), [@flet](/flet), [@judgedead53](/judgedead53), [@Maescool](/Maescool), [@mkalam-alami](/mkalam-alami), [@Scorpion1122](/Scorpion1122)
+* **Official developers**: [@Borsty](/Borsty), [@danielduner](/danielduner), [@flet](/flet), [@judgedead53](/judgedead53), [@Maescool](/Maescool), [@master-lincoln](/master-lincoln), [@mkalam-alami](/mkalam-alami), [@Scorpion1122](/Scorpion1122)
 * **Community management**: [@Austin01](/Austin01) (Website Manager | Webmaster), [@zorro300](/zorro300) (MCForums thread)
 
 ### Notable contributors
 
 The following coders have also made important [contributions](../contributors) to the game:
 
-[@xPaw](/xPaw), [@master-lincoln](/master-lincoln), [@BubblegumBalloon](/BubblegumBalloon)
+[@xPaw](/xPaw), [@BubblegumBalloon](/BubblegumBalloon)
