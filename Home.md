@@ -11,6 +11,7 @@ Welcome to the Catacomb-Snatch wiki!
 
 * ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02/20/how-to-use-the-catacomb-snatch-source-code/) by Jeb
 * [[Who's who]]: The core team behind the project
+* [Continuous integration](ci.maescool.be/job/Catacomb-Snatch/)
 
 *Contact*
 
