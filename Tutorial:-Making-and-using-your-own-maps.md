@@ -7,21 +7,17 @@ How to create your own map for Catacomb Snatch.
 ### Using it in-game
 Mac:
 
-1. Go to Library> Application Support> mojang
-
-2. Go into "levels" and drop your .bmp here.
+1. Go to **Library> Application Support> mojang**
+2. Go into **"levels"** and drop your .bmp here.
 
 Windows:
 
-1. Go to ....
-
-2. ...
+1. Go to **C:\Users\###\AppData\Roaming\.mojam**
+2. Go into **"levels"** and drop your .bmp here.
 
 Linux:
 
-1. Go to ....
-
-2. ...
-
+1. Go to **~/.mojam**
+2. Go into **"levels"** and drop your .bmp here.
 
 **Note:** Level names will be in this format - [levelname].bmp
