@@ -5,17 +5,18 @@ Welcome to the Catacomb-Snatch Wiki!
 ## Player infos
 
 * [[Player guide]]
-* [[Tutorial: Making and using your own maps]]
 * [[Troubleshooting]]
-* [Changelog](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
+* [[Tutorial: Making and using your own maps]]
 
 ## Developer Infos and Resources
 
 * ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02/20/how-to-use-the-catacomb-snatch-source-code/) by Jeb
 * [[Who's who]]: The core team behind the project
 * [Continuous integration](http://ci.maescool.be/job/Catacomb-Snatch/): Get the latest build
+* [Changelog](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
 
-*Contact*
+## Community
 
 * IRC: **#catacomb-snatch on freenode**
-* Forums: **Developer forum on [Catacombsnatch.info](http://catacombsnatch.info/forum/forumdisplay.php?fid=10)**
+* Website: [catacombsnatch.info](http://catacombsnatch.info)
+* Forums: [Official forums](http://catacombsnatch.info/forum) | [Development sub-forum](http://catacombsnatch.info/forum/forumdisplay.php?fid=10)
