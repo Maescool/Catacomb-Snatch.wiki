@@ -12,4 +12,4 @@ Here is the current core team of the project.
 
 The following coders have also made important [contributions](../contributors) to the game:
 
-[@xPaw](/xPaw), [@BubblegumBalloon](/BubblegumBalloon), [@Elosanda](/Elosanda)
+[@xPaw](/xPaw), [@BubblegumBalloon](/BubblegumBalloon), [@Elosanda](/Elosanda),[@GreenLightning](/GreenLightning)
