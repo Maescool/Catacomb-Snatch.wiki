@@ -5,7 +5,7 @@ Welcome to the Catacomb-Snatch wiki!
 ## Player info
 
 * [[Player guide]]
-* [[Tutorial: Make your own maps]] *(any volunteer to write this one?)*
+* [[Tutorial: Making and using your own maps]] *(any volunteer to write this one?)*
 * [[Troubleshooting]]
 * [Changelog](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
 
