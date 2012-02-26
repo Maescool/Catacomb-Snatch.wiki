@@ -10,8 +10,8 @@
 
 ### v1.0.0
 
-*Bugfixes only. Idem for v1.0.X*
+*Bugfixes only. Idem for v1.0.X.*
 
 ### v1.1.0
 
-Discuss the game direction on the [Catacomb Snatch forums](http://catacombsnatch.info/forum/showthread.php?tid=78)
+**Discuss the game direction on the [Catacomb Snatch forums](http://catacombsnatch.info/forum/showthread.php?tid=78)**
