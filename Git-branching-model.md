@@ -2,7 +2,7 @@
 
 * **develop**: development version (and also the default Github branch)
   * When to commit on it: Most of the time.
-* *feature/xxx**: specific branches for all big refactorings & big changes/additions to the game
+* **feature/xxx**: specific branches for all big refactorings & big changes/additions to the game
   * When to commit on it: When you work on feature xxx.
 * **release**: push bugfixes only to make the game stable and produce releases
   * When to commit on it: For release bugfixes.
