@@ -17,8 +17,8 @@ Welcome to the Catacomb-Snatch Wiki!
 
 ### Project management
 
-* [[Roadmap]] | [Changelog (outdated)](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
-* [[Git branching model]]: To understand what is in each branch
+* **HOT!** [[Roadmap]] | [Changelog (outdated)](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
+* **HOT!** [[Git branching model]]: To understand what is in each branch
 * [[Who's who]]: The core team behind the project
 
 ## Community
