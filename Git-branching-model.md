@@ -23,6 +23,6 @@ Let's say a release has just been made:
 - Once the release is made, it's the right time to merge to **develop** any **feature/xxx** branch we want to integrate to the next major version
 - Loop!
 
-### Why feature/xxx branches?
+### Why "feature/xxx" branches?
 
 The only trick is to avoid letting **release** and **develop** differ too much ; otherwise we can't easily bring back any hotfix to **develop**. That's why it's better not to push big refactorings/new big features in the "develop" branch, but on other specific ones.
