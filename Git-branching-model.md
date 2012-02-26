@@ -5,7 +5,7 @@
 * **feature/xxx**: specific branches for all big refactorings & big changes/additions to the game
   * When to commit on it: When you work on feature xxx.
 * **release**: push bugfixes only to make the game stable and produce releases
-  * When to commit on it: For release bugfixes.
+  * When to commit on it: For hotfixes.
 * **master**: contains only releases
   * When to commit on it: Never. Only merge the *release* branch when releasing a new version.
 
