@@ -7,7 +7,7 @@ Welcome to the Catacomb-Snatch Wiki!
 * [[Player guide]]
 * [[Troubleshooting]]
 * [[Tutorial: Making and using your own maps]]
-* [Changelog](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
+* [Changelog (outdated)](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
 
 ## Developer Infos and Resources
 
