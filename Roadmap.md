@@ -1,6 +1,6 @@
 ### v1.0.0 Beta
 
-*Corresponds to a feature freeze as soon as the new branching model is set up*
+*Corresponds to a feature freeze as soon as the [new branching model](Git branching model) is set up*
 
 * Feature: New help screen
 * Feature: Fullscreen mode
