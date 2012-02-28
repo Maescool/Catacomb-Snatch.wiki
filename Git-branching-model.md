@@ -1,3 +1,5 @@
+> As dicussed on the developer forums and some issues (#322, #19)
+
 **NOTE: This new branching model will be set up in a matter of days. Once a date and hour is fixed we'll make sure all core contributers are aware of it to make the transition as smooth as possible.**
 
 ## Branches list
