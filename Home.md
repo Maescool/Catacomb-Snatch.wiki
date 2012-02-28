@@ -24,5 +24,5 @@ Welcome to the Catacomb-Snatch Wiki!
 ## Community
 
 * IRC: **#catacomb-snatch on freenode**
-* Website: [catacombsnatch.info](http://catacombsnatch.net)
+* Website: [catacombsnatch.net](http://catacombsnatch.net)
 * Forums: [Official forums](http://forum.catacombsnatch.net) | [Development sub-forum](http://forum.catacombsnatch.net/forumdisplay.php?fid=10)
