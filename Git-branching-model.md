@@ -10,6 +10,8 @@
   * `When to commit on it:` For hotfixes.
 * **master**: contains only releases (contain the latest stable version at all times)
   * `When to commit on it:` Never. Only merge the *release* branch when releasing a new version.
+* **vanilla**: special branch for the vanilla version (independant from the rest)
+  * `When to commit on it:` When you work on the vanilla version.
 
 ## Release workflow
 
