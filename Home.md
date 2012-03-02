@@ -9,16 +9,17 @@ Welcome to the Catacomb-Snatch Wiki!
 * [[Tutorial: Making and using your own maps]]
 
 ## For developers
-* [How to contribute to this project (for anyone with no github experience)](https://github.com/Maescool/Catacomb-Snatch/wiki/Git-Workflow)
-### Links
+
+**Getting started**
 
 * ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02/20/how-to-use-the-catacomb-snatch-source-code/) by Jeb
+* [How to contribute to this project (for anyone with no github experience)](https://github.com/Maescool/Catacomb-Snatch/wiki/Git-Workflow)
 * [Continuous integration](http://ci.maescool.be/job/Catacomb-Snatch/): Get the latest build
 
-### Project management
+**Project management**
 
 * <u>**HOT!**</u> [[Roadmap]] | [Changelog (outdated)](https://github.com/Maescool/Catacomb-Snatch/blob/master/CHANGELOG)
-* <u>**HOT!**</u> [[Git branching model]]: To understand what is in each branch
+* <u>**HOT!**</u> [[Git branching model]] | [Tutorial](Git branching model tutorial)
 * [[Who's who]]: The core team behind the project
 
 ## Community
