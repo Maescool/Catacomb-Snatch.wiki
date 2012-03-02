@@ -16,7 +16,8 @@ The general process for working on Catacomb-Snatch is:
 6. Push the branch up to GitHub ``git push origin myBranch``
 7. Send a Pull Request on GitHub
 
-You should **never work on a clone of master**, and you should **never send a pull request from master** - always from a branch. The reasons for this are detailed below.
+You should **never work on a clone of master**, and you should **never send a pull request from master** - always from a branch.
+``TODO explain reasons``
 
 Please do not include hidden gems (i.e. updated libs, different framework version, etc.) in your pull requests. Our time is just as limited as yours, so we shouldn't have to pick out the relevant pieces.
 Handling Updates from Upstream/Master
