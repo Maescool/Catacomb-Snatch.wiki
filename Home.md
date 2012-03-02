@@ -19,7 +19,7 @@ Welcome to the Catacomb-Snatch Wiki!
 **Project management**
 
 * <u>**HOT!**</u> [[Roadmap]]
-* <u>**HOT!**</u> [[Git branching model]] | [Tutorial](wiki/Git branching model tutorial)
+* <u>**HOT!**</u> [[Git branching model]] | [Tutorial (**TODO**)](wiki/Git branching model tutorial)
 * [[Who's who]]: The core team behind the project
 
 ## Community
