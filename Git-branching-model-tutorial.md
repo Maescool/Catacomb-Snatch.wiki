@@ -1,6 +1,15 @@
 ## Getting started FAQ
 
-### Q: Branching? WTF?
+### Q: WTF I just want to code!
+
+To make sure you're coding in the right place, just run once:
+```
+git checkout -b develop
+git pull origin develop
+```
+And have fun.
+
+### Q: So... Branching?
 
 **A:** Just take a few minutes to follow [this tutorial](http://book.git-scm.com/3_basic_branching_and_merging.html), the branching/merging concept is an awesome thing you probably want to master when working with Git.
 
