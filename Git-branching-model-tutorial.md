@@ -15,7 +15,7 @@ And have fun.
 
 **A:** Just take a few minutes to follow [this tutorial](http://book.git-scm.com/3_basic_branching_and_merging.html), the branching/merging concept is an awesome thing you probably want to understand when working with Git.
 
-*(Note: This might sound complicated at first, but you won't have to deal with it that much, plus it really helps when you're working in big teams!)*
+*(Note: This might sound complicated at first, but you won't have to deal with it that much, while it really helps when you're working in big teams!)*
 
 ### Q: Where am I supposed to commit things?
 
