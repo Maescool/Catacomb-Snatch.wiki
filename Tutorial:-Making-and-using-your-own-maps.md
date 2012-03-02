@@ -3,7 +3,7 @@ How to create your own map for Catacomb Snatch.
 ### Resources
 * Use the in-game level editor
 * Downloadable java-based tool by irvine: [Forum Link](http://www.minecraftforum.net/topic/1046349-the-catacomb-snatch-project-github/page__view__findpost__p__13020903)
-* Web based map creator by rickstain: [Direct Link](http://csleveleditor.info/)
+* Web based map created by rickstain: [Direct Link](http://csleveleditor.info/)
 
 ### Using it in-game
 Mac:
