@@ -6,6 +6,8 @@ Both are free to read.
 
 ## Overview
 
+``TODO replace master with develop?`` [(why)](https://github.com/Maescool/Catacomb-Snatch/wiki/Git-branching-model-tutorial#wiki-where)
+
 The general process for working on Catacomb-Snatch is:
 
 1. Fork on GitHub
@@ -20,7 +22,6 @@ You should **never work on a clone of master**, and you should **never send a pu
 ``TODO explain reasons``
 
 Please do not include hidden gems (i.e. updated libs, different framework version, etc.) in your pull requests. Our time is just as limited as yours, so we shouldn't have to pick out the relevant pieces.
-Handling Updates from Upstream/Master
 
 ## Handling Updates from Upstream/Master
 
@@ -34,7 +35,7 @@ While you're working away in your branch it's quite possible that your upstream 
 5. Switch back to feature branch ``git checkout myBranch``
 6. Rebase from current master ``git rebase master myBranch``
 7. Push latest changes to your remote master
-   ``git push origin master`` - (optional) this this makes sure your own remote master is up to date
+   ``git push origin master`` - (optional) this makes sure your own remote master is up to date
 
     This ensures that your history is "clean" i.e. you have one branch off from master followed by your changes in a straight line. Failing to do this ends up with several "messy" merges in your history, which we don't want. This is the reason why you should always work in a branch and you should never be working in, or sending pull requests from, master.
 
