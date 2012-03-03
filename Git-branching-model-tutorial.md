@@ -14,7 +14,7 @@ See [issue #701](https://github.com/Maescool/Catacomb-Snatch/issues/701) to swit
 
 ### <a name="where"></a>Q: Where am I supposed to commit things?
 
-**A:** Most of the time, on the `developer` branch. The few exceptions are:
+**A:** Most of the time, on the `develop` branch. The few exceptions are:
 
 * When working on a specific big feature: each important addition/refactoring (like the "Campaign mode") are develop in specific `feature/xxx` branches.
 * When fixing a bug present in a realease: the latest release is still available for changes on the `develop` branch, and bugfixes should be sent here so that we can release a patched version afterwards.
