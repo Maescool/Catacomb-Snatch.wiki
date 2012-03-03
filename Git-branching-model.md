@@ -1,7 +1,3 @@
-> As dicussed on the developer forums and some issues (#322, #19)
-
-**NOTE: This new branching model will be set up this Saturday, March 1st, 10am GMT. See [#639](https://github.com/Maescool/Catacomb-Snatch/issues/639) for the related announcement.**
-
 ## Branches list
 
 * **develop**: development version (and also the default Github branch)
