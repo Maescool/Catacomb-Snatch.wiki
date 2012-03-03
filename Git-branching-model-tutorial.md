@@ -6,7 +6,7 @@
 
 See [issue #701](https://github.com/Maescool/Catacomb-Snatch/issues/701) to switch to the `develop` branch instead of `master`.
 
-### Q: So... Branching?
+### Q: So... What is branching?
 
 **A:** Just take a few minutes to follow [this tutorial](http://book.git-scm.com/3_basic_branching_and_merging.html), the branching/merging concept is an awesome thing you probably want to understand when working with Git.
 
