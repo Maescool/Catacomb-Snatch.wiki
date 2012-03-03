@@ -1,5 +1,3 @@
-**When the new branching model will be set up, please send this link to those still pushing to `master` instead of `develop`. Thanks!**
-
 ## Getting started FAQ
 
 ### Q: WTF I just want to code!
