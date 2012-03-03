@@ -13,7 +13,7 @@
 
 ## Release workflow
 
-<a href="https://github.com/Maescool/Catacomb-Snatch/wiki/branching-model.gif"><img src="https://github.com/Maescool/Catacomb-Snatch/wiki/branching-model.gif" height="200" /></a>
+<img src="https://github.com/Maescool/Catacomb-Snatch/wiki/branching-model.gif" />
 
 Let's say a release has just been made:
 
