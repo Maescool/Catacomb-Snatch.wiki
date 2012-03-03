@@ -27,7 +27,7 @@ And have fun.
 
 Click below to view a nice schema of the branching model:
 
-<a href="https://github.com/Maescool/Catacomb-Snatch/wiki/branching-model.gif" /><img src="https://github.com/Maescool/Catacomb-Snatch/wiki/branching-model.gif" height="200" /></a>
+<a href="https://github.com/Maescool/Catacomb-Snatch/wiki/branching-model.gif"><img src="https://github.com/Maescool/Catacomb-Snatch/wiki/branching-model.gif" height="200" /></a>
 
 ### Q: Ok, so how do I choose a branch/merge a branch/cancel a merge?
 
