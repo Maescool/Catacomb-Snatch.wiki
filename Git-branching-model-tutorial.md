@@ -4,12 +4,7 @@
 
 ### Q: WTF I just want to code!
 
-To make sure you're coding in the right place, just run once:
-```
-git checkout -b develop
-git pull origin develop
-```
-And have fun.
+See [issue #701](https://github.com/Maescool/Catacomb-Snatch/issues/701) to switch to the `develop` branch instead of `master`.
 
 ### Q: So... Branching?
 
