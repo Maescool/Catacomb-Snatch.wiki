@@ -29,4 +29,6 @@ Let's say a release has just been made:
 
 ### Why "feature/xxx" branches?
 
-The only trick is to avoid letting **release** and **develop** differ too much ; otherwise we can't easily bring back any hotfix to **develop**. That's why it's better not to push big refactorings/new big features in the "develop" branch, but on other specific ones.
+One of the reasons is to avoid letting **release** and **develop** differ too much ; otherwise we can't easily bring back any hotfix to **develop**. It's better to use specific branches for such features, that will be merged to develop at the right moment (hopefully where no more **release** bugfixes are to be expected).
+
+Also, more obviously, adding something like "campaign mode" can't be done in one commit, so better let the devs do their mess in their own branch and notify the others when it's ready.
