@@ -17,7 +17,7 @@ And have fun.
 
 *(Note: This might sound complicated at first, but you won't have to deal with it that much, while it really helps when you're working in big teams!)*
 
-### Q: Where am I supposed to commit things?
+### <a name="where"></a>Q: Where am I supposed to commit things?
 
 **A:** Most of the time, on the `developer` branch. The few exceptions are:
 
