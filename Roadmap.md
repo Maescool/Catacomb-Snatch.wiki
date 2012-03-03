@@ -16,4 +16,4 @@
 
 ### v1.1.0
 
-**Discuss the game direction on the [Catacomb Snatch forums](http://catacombsnatch.not/forum/showthread.php?tid=78)**
+**Discuss the game direction on the [Catacomb Snatch forums](http://catacombsnatch.net/forum/showthread.php?tid=78)**
