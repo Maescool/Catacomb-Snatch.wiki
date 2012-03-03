@@ -1,3 +1,5 @@
+**This page helps you get started with the [new branching model](https://github.com/Maescool/Catacomb-Snatch/wiki/Git-branching-model-tutorial).**
+
 ## Getting started FAQ
 
 ### Q: WTF I just want to code!
