@@ -15,3 +15,6 @@
 |Turret Team1|990099|
 |Turret Team2|990033|
 |Treasure Pile|ffff00|
+
+Most colors an easily be extracted from the source using this command: 
+<pre><code>find -iname "*.java"|xargs egrep "COLOR\s*=\s*[0-9a-fA-Fx]+</code></pre>
