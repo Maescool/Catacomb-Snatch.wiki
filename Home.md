@@ -13,6 +13,7 @@ Welcome to the Catacomb-Snatch Wiki!
 **Getting started**
 
 * ["How to Use the Catacomb Snatch Source Code"](http://www.mojang.com/2012/02/20/how-to-use-the-catacomb-snatch-source-code/) by Jeb
+* [Code styling rules](Code-Style)
 * [How to contribute to this project (for anyone with no github experience)](https://github.com/Maescool/Catacomb-Snatch/wiki/Git-Workflow)
 * [Continuous integration](http://ci.maescool.be/job/Catacomb-Snatch/): Get the latest build
 
