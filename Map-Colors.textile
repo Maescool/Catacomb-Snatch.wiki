@@ -11,6 +11,7 @@
 |Snake|990000|
 |Mummy|cc0000|
 |Scarab|ff0000|
+|Pharao|ffdd00|
 |Turret|990066|
 |Turret Team1|990099|
 |Turret Team2|990033|
