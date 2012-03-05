@@ -1,0 +1,17 @@
+|**Element**|**Color**|
+|SpikeTrap|0000ff|
+|SpikeTrap1|0000fd|
+|SpikeTrap2|0000fe|
+|DropTrap|0000cc|
+|Spawner Bat|006600|
+|Spawner Snake|009900|
+|Spawner Mummy|00cc00|
+|Spawner Scarab|00ff00|
+|Bat|660000|
+|Snake|990000|
+|Mummy|cc0000|
+|Scarab|ff0000|
+|Turret|990066|
+|Turret Team1|990099|
+|Turret Team2|990033|
+|Treasure Pile|ffff00|
