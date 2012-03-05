@@ -15,6 +15,16 @@
 |Turret Team1|990099|
 |Turret Team2|990033|
 |Treasure Pile|ffff00|
+|Loot (200)|100700|
+|Unpassable Sand Tile|888800|
+|Wall Tile|ff0000|
+|Destroyable Wall Tile|ff7777|
+|Sand Tile|A8A800|
+|Hole Tile|000000|
+|FloorTile|ffffff|
+|Unbreakable Rail Tile|969696|
+
+
 
 Most colors an easily be extracted from the source using this command: 
 <pre><code>find -iname "*.java"|xargs egrep "COLOR\s*=\s*[0-9a-fA-Fx]+"</code></pre>
