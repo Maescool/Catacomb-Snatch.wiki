@@ -22,6 +22,10 @@ Welcome to the Catacomb-Snatch Wiki!
 * <u>**HOT!**</u> [[Git branching model]] | [Tutorial (**TODO**)](wiki/Git branching model tutorial)
 * [[Who's who]]: The core team behind the project
 
+**Reference**
+
+* [[Map Colors]]
+
 ## Community
 
 * IRC: **#catacomb-snatch on freenode**
