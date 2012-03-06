@@ -1,6 +1,16 @@
-To have a consistent code structure we need every developer to follow the following style rules: 
+Consistent coding style makes code easier to maintain.  When submitting pull requests containing new code or modifications to existing code, please try to stick to these guidelines.  If ever in doubt about anything here or in the code, simply ask about it on the forums or IRC.
 
-* We use 1TBS style for indenting blocks.
-* Blocks should be indented using tabs.
+## Indentation
+* We use **1TBS** style for indenting blocks.
+* Blocks should be indented using **8**-character **tabs**, not spaces.
 
-Standard Java conventions apply for other areas like letter-casing. Please refer to the rest of the code if in doubt or ask someone of the maintainers (IRC or Forum).
+## Splitting Long Lines
+
+TODO
+
+## Spacing
+
+TODO
+
+## Naming
+* Standard Java conventions apply for other areas like letter-casing.
