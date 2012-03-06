@@ -39,6 +39,6 @@ TODO
 * Use the standard [[Java naming conventions|http://www.oracle.com/technetwork/java/javase/documentation/codeconventions-135099.html]].
     * Classes and Interfaces should be **nouns** in capitalized **CamelCase**, e.g. `MojamComponent`, `TitleMenu`
     * Methods should be **verbs** in **camelCase** with the first letter lowercase, e.g. `run`, `scaleBitmap`
-    * Variables should be also in **camelCase** with the first letter lowercase, e.g. `color`, `blitWidth`
+    * Variables should also be in **camelCase** with the first letter lowercase, e.g. `color`, `blitWidth`
     * Constants should be in **UPPERCASE**, with words separated by underscores ('_'), e.g. `SCALE`, `GAME_VERSION`
 * Try to avoid excessively shortening variable names.  Don't use single letters except when their meaning is clear, e.g. `i` as an index in a `for` loop.  Also common are `x`, `y`, `w`, and `h`, but use longer names when appropriate, e.g. `xOffset` instead of `xx`, `x2`, or other equally obscure transformations.
