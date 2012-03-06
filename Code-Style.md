@@ -35,4 +35,9 @@ TODO
 TODO
 
 ## Naming
-* Standard Java conventions apply for other areas like letter-casing.
+* Stick to **US English** spellings, e.g. use `color` rather than `colour`, `couleur`, or `カラー`.
+* Use the standard [[Java naming conventions|http://www.oracle.com/technetwork/java/javase/documentation/codeconventions-135099.html]].
+    * Classes and Interfaces should be **nouns** in capitalized **CamelCase**, e.g. `MojamComponent`, `TitleMenu`
+    * Methods should be **verbs** in **camelCase** with the first letter lowercase, e.g. `run`, `scaleBitmap`
+    * Variables should be also in **camelCase** with the first letter lowercase, e.g. `color`, `blitWidth`
+    * Constants should be in **UPPERCASE**, with words separated by underscores ('_'), e.g. `SCALE`, `GAME_VERSION`
