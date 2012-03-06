@@ -24,6 +24,7 @@
 |Hole Tile|000000|
 |FloorTile|ffffff|
 |Unbreakable Rail Tile|969696|
+|Treasure Chest|c4e570|
 
 
 
