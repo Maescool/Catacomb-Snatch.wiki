@@ -26,7 +26,7 @@ Click below to view a nice schema of the branching model:
 
 ### Q: Ok, so how do I choose a branch/merge a branch/cancel a merge?
 
-**A:** Take a quick look at [the tutorial](book.git-scm.com/3_basic_branching_and_merging.html) I linked above, you'll probably find your answer there. If this doesn't help, links to the forum/IRC channel are available [here](https://github.com/Maescool/Catacomb-Snatch/wiki), you'll probably find someone who can help!
+**A:** Take a quick look at [the tutorial](http://book.git-scm.com/3_basic_branching_and_merging.html) I linked above, you'll probably find your answer there. If this doesn't help, links to the forum/IRC channel are available [[here|Home]], you'll probably find someone who can help!
 
 ## Common situations
 
