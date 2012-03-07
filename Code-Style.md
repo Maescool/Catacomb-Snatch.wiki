@@ -1,7 +1,7 @@
 Consistent coding style makes code easier to maintain.  When submitting pull requests containing new code or modifications to existing code, please try to stick to these guidelines.  If ever in doubt about anything here or in the code, simply ask about it on the forums or IRC.
 
 ## Indentation
-* Indent blocks with **8**-character **tabs**, never spaces.
+* Indent blocks with **4**-character-wide **tabs**.  Do not use spaces.
 * Use the **[[1TBS|https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS]]** style.  Statements such as `if`, `else`, or `while` should include their opening brace on the same line.  Always use braces, even for single-line conditional statements.
 
 ### Good
