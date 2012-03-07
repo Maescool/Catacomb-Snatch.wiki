@@ -19,20 +19,15 @@ if (condition)
 {
 	doSomething();
 }
+
+if (condition)
+	doSomethingElse();
 ```
 
 ### Worse
 ```java
-if (condition)
-	doSomething();
+if (condition) doSomething();
 ```
-## Splitting Long Lines
-
-TODO
-
-## Spacing
-
-TODO
 
 ## Naming
 * Stick to **US English** spellings, e.g. use `color` rather than `colour`, `couleur`, or `カラー`.
@@ -42,3 +37,34 @@ TODO
     * Variables should also be in **camelCase** with the first letter lowercase, e.g. `color`, `blitWidth`
     * Constants should be in **UPPERCASE**, with words separated by underscores ('_'), e.g. `SCALE`, `GAME_VERSION`
 * Try to avoid excessively shortening variable names.  Don't use single letters except when their meaning is clear, e.g. `i` as an index in a `for` loop.  Also common are `x`, `y`, `w`, and `h`, but use longer names when appropriate, e.g. `xOffset` instead of `xx`, `x2`, or other equally obscure transformations.
+
+## Comments
+
+* Try to keep the width of comment blocks within **80** characters.
+* Use multi-line `/*` `*/` comments for comments spanning multiple lines, rather than repeated single-line `//` comments.
+
+### Good
+```java
+/*
+ * An asterix also begins each
+ * line in the comment block.
+ */
+```
+
+### Bad
+```java
+// Don't use these for
+// multi-line comments.
+```
+
+## Line Length
+
+* There is no hard limit on the length of lines containing only code, but try to split longer lines (over **120** characters) if possible.
+* Do not leave spaces at the end of a line.
+* *TODO*: Splitting conditional and arithmetic expressions
+* *TODO*: Splitting a long function definition or call
+
+## Spacing
+
+* *TODO*: Probably just for the truly pedantic, but include some examples of spacing around parameters in function calls, array indicies, and around statements.
+
