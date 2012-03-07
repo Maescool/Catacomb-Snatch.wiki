@@ -29,6 +29,19 @@ if (condition)
 if (condition) doSomething();
 ```
 
+## Line endings
+* Use **Unix-style** line-endings, i.e. LF (`\n`) instead of CRLF(`\r\n`).  More details can be found in the [[GitHub Help on Line Endings|http://help.github.com/line-endings/]].  Use the following command to correctly set the `core.autocrlf` option.
+
+### Mac/Linux
+```terminal
+$ git config --global core.autocrlf input
+```
+
+### Windows
+```terminal
+$ git config --global core.autocrlf true
+```
+
 ## Naming
 * Stick to **US English** spellings, e.g. use `color` rather than `colour`, `couleur`, or `カラー`.
 * Use the standard [[Java naming conventions|http://www.oracle.com/technetwork/java/javase/documentation/codeconventions-135099.html]].
