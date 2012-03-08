@@ -1,5 +1,9 @@
 Consistent coding style makes code easier to maintain.  When submitting pull requests containing new code or modifications to existing code, please try to stick to these guidelines.  If ever in doubt about anything here or in the code, simply ask about it on the forums or IRC.
 
+Not all files currently follow these guidelines.  If you find yourself modifying one of these, it is more important to be consistent within the file than to be consistent with the rest of the project, e.g. don't mix different line endings within a file.  This also ensures that your diffs clearly show only relevant changes.
+
+*TODO*: It's always a mess to do it (makes blame and diff less useful across the update), but some cleanup may be needed for particularly bad files.
+
 ## Line endings
 * Use **Unix-style** line-endings, i.e. LF (`\n`) instead of CRLF(`\r\n`).  More details can be found in the [[GitHub Help on Line Endings|http://help.github.com/line-endings/]].  Use the following command to correctly set the `core.autocrlf` option.
 
