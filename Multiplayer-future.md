@@ -8,10 +8,12 @@ On LAN this works perfectly fine, but as soon there is some latency (ping) betwe
 
 #### Future view
 There is a lot of documentation about how MP networking can be done, here is some reading material:
+
 * http://gafferongames.com/networking-for-game-programmers/
 * http://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking
 
 this means:
+
 * fast but reliable network connection (extended UDP) (TCP IS ABSOLUTE EVIL FOR MULTIPLAYER!)
 * input prediction
 * lag compensation
