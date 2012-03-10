@@ -18,11 +18,10 @@ this means:
 * ticks handled by the server
 
 ## Phase 2
-### Part 1
-#### Multiplayer Lobby
+### Multiplayer Lobby
 The title explains it self.. when hosting a server, player can join a lobby, until the game-master starts the game.
 
-#### Master server
+### Master server
 When you host a server, you have the choice to make it public or private
 
 ## Phase 3
