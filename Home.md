@@ -26,6 +26,7 @@ Welcome to the Catacomb-Snatch Wiki!
 **Reference**
 
 * [[Map Colors]]
+* [[Multiplayer-future]]
 
 ## Community
 
