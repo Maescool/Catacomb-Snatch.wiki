@@ -3,7 +3,7 @@
 ### Massive backend work
 Total redesign of how MP(multiplayer) will be handled by the client
 #### Current state
-Now the 2 clients are bawse, and synced with a synchronized random
+Now the 2 clients are bawse, synced with a synchronized random
 On LAN this works perfectly fine, but as soon there is some latency (ping) between the 2 clients, everything goes foobar..
 
 #### Future view
