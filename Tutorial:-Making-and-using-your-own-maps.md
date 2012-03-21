@@ -11,9 +11,14 @@ Mac:
 1. Go to **Library> Application Support> mojang**
 2. Go into **"levels"** and drop your .bmp here.
 
-Windows:
+Windows Vista and highers:
 
 1. Go to **C:\Users\###\AppData\Roaming\.mojam**
+2. Go into **"levels"** and drop your .bmp here.
+
+Windows XP:
+
+1. Go to **C:\Users\###\AppData\.mojam**
 2. Go into **"levels"** and drop your .bmp here.
 
 Linux:
