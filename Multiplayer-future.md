@@ -1,5 +1,5 @@
 # This document explains what the Multiplayer will be/should be looking like
-## Phase 1 **DONE**
+## Phase 1 **(DONE)**
 ### Massive backend work
 Total redesign of how MP(multiplayer) will be handled by the client
 #### Current state
